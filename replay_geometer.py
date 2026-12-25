@@ -9,7 +9,7 @@ Download the pinned archive and audit it with standard Python:
 Optionally replay from an installed Eureka checkout with its dependencies
 and NLTK wordnet cached. Set PYTHONPATH to the checkout under test:
 
-    PYTHONPATH=. python /path/to/replay_geometer.py /path/to/GeoMeter.zip --replay
+    PYTHONPATH=. python -P /path/to/replay_geometer.py /path/to/GeoMeter.zip --replay
 
 Tested on CPython 3.12.16 with pandas 2.2.3 and 3.1.2.
 PR #213 base a799da5dd91ad01cfd6248bb72f47bfa68e0e3cb yields 6/21 strict JSON reports.
